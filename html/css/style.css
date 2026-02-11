@@ -1,0 +1,101 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #e6ecf3; /* Fondo suave azul-grisáceo */
+  color: #333;
+  transition: background 0.3s, color 0.3s;
+}
+
+header {
+  background: #0078d7;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.welcome {
+  margin: 10px 0;
+  font-size: 1.1em;
+}
+
+main {
+  padding: 20px;
+  max-width: 800px;
+  margin: auto;
+}
+
+section {
+  margin-bottom: 30px;
+  background: #fdfdfd; /* Un gris muy claro en lugar de blanco puro */
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+h2 {
+  color: #0078d7;
+}
+
+button {
+  background: #0078d7;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #005a9e;
+}
+
+.descripcion {
+  display: none;
+  margin-top: 15px;
+  line-height: 1.6;
+  animation: fadeIn 0.5s ease;
+  background: #f4f6f9; /* Fondo suave para las descripciones */
+  border-radius: 6px;
+  padding: 15px;
+}
+
+/* Animación suave */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* 🌙 Modo oscuro */
+body.dark-mode {
+  background: #1e1e1e;
+  color: #ddd;
+}
+
+body.dark-mode header {
+  background: #111;
+}
+
+body.dark-mode section {
+  background: #2a2a2a;
+  box-shadow: none;
+}
+
+body.dark-mode h2 {
+  color: #66b2ff;
+}
+
+body.dark-mode button {
+  background: #444;
+}
+
+body.dark-mode button:hover {
+  background: #666;
+}
+
+body.dark-mode .descripcion {
+  background: #333;
+  color: #ddd;
+}

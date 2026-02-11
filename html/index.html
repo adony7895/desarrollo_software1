@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Descripciones</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      transition: background-color 0.3s, color 0.3s;
+      margin: 0;
+      padding: 20px;
+    }
+
+    /* Modo claro */
+    body.light-mode {
+      background-color: #ffffff;
+      color: #000000;
+    }
+
+    /* Modo oscuro */
+    body.dark-mode {
+      background-color: #121212;
+      color: #ffffff;
+    }
+
+    .descripcion {
+      display: none;
+      margin: 10px 0;
+      padding: 10px;
+      border: 1px solid #ccc;
+      background-color: #f9f9f9;
+    }
+
+    body.dark-mode .descripcion {
+      background-color: #1e1e1e;
+      border-color: #555;
+    }
+
+    button {
+      margin-top: 10px;
+      padding: 6px 12px;
+      cursor: pointer;
+      border: none;
+      border-radius: 5px;
+    }
+
+    .intro {
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+
+    img {
+      max-width: 100%;
+      border-radius: 8px;
+      margin-top: 10px;
+    }
+
+    footer {
+      margin-top: 20px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body class="light-mode">
+  <div class="intro">
+    Hola, bienvenido. Aquí puedes explorar dos partes de esta página:  
+    - Conocer al autor y su historia.  
+    - Descubrir qué es el desarrollo de software.  
+    Esta web busca presentarse de manera sencilla, como si un usuario común estuviera navegando y aprendiendo sobre estos temas.
+  </div>
+
+  <!-- Botón para cambiar modo -->
+  <button onclick="toggleMode()">Cambiar modo claro/oscuro</button>
+
+  <button onclick="toggleDescripcion('desc1')">Ver descripción del autor</button>
+  <div id="desc1" class="descripcion">
+    Soy Adony Gabriel Perea cuero naci el 30 de abril del 2007 y actualmente me encuentro  estudiando en la universidad del valle Tecnología y Desarrollo de Software. 
+    Me gusta el tema del desarrollo de software y me gusta explorar nuevas herramientas  para mejorar la calidad del software.
+    <img src=""C:\Users\ADONYZZZ\OneDrive\Desktop\html\img.jpeg"" 
+  </div>
+
+  <button onclick="toggleDescripcion('desc2')">Ver descripción de desarrollo de software</button>
+  <div id="desc2" class="descripcion">
+    El desarrollo de software es el proceso de imaginar, diseñar, programar, probar y mantener aplicaciones 
+    o sistemas informáticos. Hoy en día se apoya en metodologías como ágil y DevOps, que fomentan la colaboración, 
+    la entrega continua y la adaptación rápida a los cambios. Es un campo que mezcla creatividad, lógica y gestión 
+    de proyectos, con un impacto directo en la vida diaria de millones de personas.
+  
+  </div>
+
+  <footer>
+    © 2026 Adony Gabriel Perea
+  </footer>
+ © profe lucio
+
+  <script>
+    function toggleDescripcion(id) {
+      const desc = document.getElementById(id);
+      if (desc.style.display === "none" || desc.style.display === "") {
+        desc.style.display = "block";
+      } else {
+        desc.style.display = "none";
+      }
+    }
+
+    function toggleMode() {
+      const body = document.body;
+      body.classList.toggle("light-mode");
+      body.classList.toggle("dark-mode");
+    }
+  </script>
+</body>
+</html>
